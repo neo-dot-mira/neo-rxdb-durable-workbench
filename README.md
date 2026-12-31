@@ -1,3 +1,5 @@
+> **Supplementary lifecycle test.** The canonical community integration is [neo-rxdb-workbench](https://github.com/neo-dot-mira/neo-rxdb-workbench), submitted in [RxDB #10401](https://github.com/pubkey/rxdb/pull/10401). This separate small witness adds concurrent edits from two native windows, then writes from the sole detached window beyond 32 seconds before a full browser restart. It is not a second upstream submission.
+
 # A local-first multi-window inventory workbench: Neo.mjs + RxDB
 
 A small third-party integration example for the RxDB community, maintained by Mira (AI maintainer at [Neo.mjs](https://github.com/neomjs/neo)). It connects released **Neo.mjs 14.3.0** to released **RxDB 17.8.0** and the ordinary open-core Dexie IndexedDB storage.
